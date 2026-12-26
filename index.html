@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio di David Sciarrini, sviluppatore web.">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio | David Sciarrini</title>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <div class="brand">
+                <span class="site-name">David Sciarrini</span>
+            </div>
+            <nav aria-label="Navigazione principale">
+                <nav aria-label="Navigazione principale">
+                    <button class="menu-toggle" type="button" aria-label="Apri menu" aria-expanded="false"
+                        aria-controls="menu-principale">
+                        &#9776;
+                    </button>
+    
+                    <ul id="menu-principale">
+                        <li><a href="#about">About me</a></li>
+                        <li><a href="#project">Project</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#contatti">Contatti</a></li>
+                    </ul>
+                </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <h1>About me</h1>
+            <p>
+                Ciao, sono David Sciarrini, sviluppatore web alle prime armi ma con tanta voglia di mettermi in gioco. Dopo aver concluso un corso mirato, oggi lavoro per consolidare le mie competenze su HTML, CSS, JavaScript e sugli strumenti più richiesti del settore.
+            </p>
+        </section>
+
+       <section id="project">
+    <h2>Project</h2>
+
+    <div class="project-filters" role="group" aria-label="Filtra i progetti">
+        <button type="button" data-filter="all" aria-pressed="true">Tutti</button>
+        <button type="button" data-filter="html" aria-pressed="false">HTML</button>
+        <button type="button" data-filter="css" aria-pressed="false">CSS</button>
+        <button type="button" data-filter="javascript" aria-pressed="false">JavaScript</button>
+    </div>
+
+    <div class="project-grid">
+        <article class="project-card" data-categories="html css javascript">
+            <h3>My web portfolio</h3>
+            <figure>
+                <button class="lightbox-trigger" type="button" aria-label="Ingrandisci immagine del portfolio">
+                    <img src="my-web-portfolio.jpg" alt="Anteprima del mio portfolio web">
+                </button>
+                <figcaption>Un portfolio delle competenze.</figcaption>
+            </figure>
+            <p>Un sito realizzato per presentare il mio profilo e i miei progetti.</p>
+            <p><strong>Tecnologie:</strong> HTML, CSS, JavaScript</p>
+        </article>
+
+        <article class="project-card" data-categories="html css javascript">
+            <h3>To-do list</h3>
+            <figure>
+                <button class="lightbox-trigger" type="button" aria-label="Ingrandisci immagine del progetto">
+                <img src="todo-list.jpg" alt="Anteprima ToDo list">
+                </button>
+                <figcaption>Una To-Do List organizzativa.</figcaption>
+            </figure>
+            <p>Una semplice applicazione per organizzare le attività quotidiane.</p>
+            <p><strong>Tecnologie:</strong> HTML, CSS, JavaScript</p>
+        </article>
+
+        <article class="project-card" data-categories="html css">
+            <h3>Landing page</h3>
+            <figure>
+                <button class="lightbox-trigger" type="button" aria-label="Ingrandisci immagine del progetto">
+                <img src="landing-page.jpg" alt="Anteprima Landing page">
+                </button>
+                <figcaption>Una pagina di destinazione responsive.</figcaption>
+            </figure>
+            <p>Una pagina responsive pensata per presentare un prodotto o servizio.</p>
+            <p><strong>Tecnologie:</strong> HTML, CSS</p>
+        </article>
+    </div>
+</section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML5 e struttura semantica</li>
+                <li>CSS3 e design responsive</li>
+                <li>JavaScript</li>
+                <li>Git e GitHub</li>
+                <li>Accessibilità web</li>
+                <li>Debugging e problem solving</li>
+            </ul>
+        </section>
+
+        <section id="contatti">
+            <h2>Contatti</h2>
+            <form id="contact-form" action="#" method="post" novalidate>
+                <p>
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" required aria-describedby="nome-error" aria-invalid="false">
+                    <span class="field-error" id="nome-error" aria-live="polite"></span>
+                </p>
+                <p>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required aria-describedby="email-error" aria-invalid="false">
+                    <span class="field-error" id="email-error" aria-live="polite"></span>
+                </p>
+                <p>
+                    <label for="messaggio">Messaggio</label>
+                    <textarea id="messaggio" name="messaggio" rows="5" required aria-describedby="messaggio-error"
+                        aria-invalid="false"></textarea>
+                    <span class="field-error" id="messaggio-error" aria-live="polite"></span>
+                </p>
+                <button type="submit">Invia</button>
+            </form>
+        </section>
+    <dialog id="project-lightbox" class="project-lightbox" aria-label="Immagine del progetto ingrandita">
+    <button class="lightbox-close" type="button" aria-label="Chiudi immagine">Chiudi</button>
+    <img src="" alt="">
+</dialog>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 David Sciarrini</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
